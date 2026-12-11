@@ -158,7 +158,6 @@ private struct TodayContent: View {
 
     private var actionButtons: some View {
         let isWorking = store.active != nil
-        let isOnBreak = store.active?.isOnBreak ?? false
         return HStack(spacing: 10) {
             Button {
                 if isWorking { withAnimation(.easeIn(duration: 0.25)) { _ = store.clockOut() } } else { store.clockIn() }
@@ -172,19 +171,6 @@ private struct TodayContent: View {
             }
             .buttonStyle(.plain)
             .sensoryFeedback(.success, trigger: isWorking)
-
-            Button {
-                store.toggleBreak()
-            } label: {
-                Text(isOnBreak ? "結束休息" : "休息")
-                    .font(.subheadline.weight(.semibold))
-                    .frame(width: 100, height: 56)
-                    .foregroundStyle(isOnBreak ? Theme.amber : .primary)
-                    .cardBackground(16, tint: isOnBreak ? Theme.amber.opacity(0.15) : nil)
-            }
-            .buttonStyle(.plain)
-            .disabled(!isWorking)
-            .opacity(isWorking ? 1 : 0.45)
         }
     }
 

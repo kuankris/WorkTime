@@ -28,6 +28,8 @@ struct ContentView: View {
         .task { Notifier.requestAuthorization() }
         .onChange(of: scenePhase, initial: true) {
             if scenePhase == .active {
+                // 已拿掉手動休息；舊版留下還在休息中的狀態就直接結束
+                if store.active?.isOnBreak == true { store.toggleBreak() }
                 store.rescheduleReminder()
                 LocationService.shared.syncMonitoring()
             }

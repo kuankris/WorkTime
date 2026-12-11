@@ -443,13 +443,14 @@
 		B00000000000000000000032 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				APP_ID_BASE = com.kris.worktime;
 				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIcon-Dark AppIcon-Green AppIcon-Sunset AppIcon-Purple AppIcon-Light";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = WorkTime.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 5DPVF3DTU8;
+				DEVELOPMENT_TEAM = B22W87PX49;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WorkTime/Info.plist;
 				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
@@ -460,7 +461,6 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				APP_ID_BASE = com.ray.worktime;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_ID_BASE)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
@@ -471,13 +471,14 @@
 		B00000000000000000000033 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				APP_ID_BASE = com.kris.worktime;
 				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIcon-Dark AppIcon-Green AppIcon-Sunset AppIcon-Purple AppIcon-Light";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = WorkTime.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 5DPVF3DTU8;
+				DEVELOPMENT_TEAM = B22W87PX49;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WorkTime/Info.plist;
 				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
@@ -488,7 +489,6 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				APP_ID_BASE = com.ray.worktime;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_ID_BASE)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
@@ -499,10 +499,11 @@
 		C00000000000000000000032 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				APP_ID_BASE = com.kris.worktime;
 				CODE_SIGN_ENTITLEMENTS = WorkTimeWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 5DPVF3DTU8;
+				DEVELOPMENT_TEAM = B22W87PX49;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WorkTimeWidget/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = WorkTime;
@@ -512,7 +513,6 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				APP_ID_BASE = com.ray.worktime;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_ID_BASE).widget";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -525,10 +525,11 @@
 		C00000000000000000000033 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				APP_ID_BASE = com.kris.worktime;
 				CODE_SIGN_ENTITLEMENTS = WorkTimeWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 5DPVF3DTU8;
+				DEVELOPMENT_TEAM = B22W87PX49;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WorkTimeWidget/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = WorkTime;
@@ -538,7 +539,6 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				APP_ID_BASE = com.ray.worktime;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_ID_BASE).widget";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -551,12 +551,13 @@
 		D00000000000000000000032 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				APP_ID_BASE = com.kris.worktime;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = WorkTimeWatch.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 5DPVF3DTU8;
+				DEVELOPMENT_TEAM = B22W87PX49;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = WorkTime;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
@@ -567,7 +568,6 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				APP_ID_BASE = com.ray.worktime;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_ID_BASE).watchkitapp";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
@@ -581,12 +581,13 @@
 		D00000000000000000000033 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				APP_ID_BASE = com.kris.worktime;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = WorkTimeWatch.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 5DPVF3DTU8;
+				DEVELOPMENT_TEAM = B22W87PX49;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = WorkTime;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
@@ -597,7 +598,6 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				APP_ID_BASE = com.ray.worktime;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_ID_BASE).watchkitapp";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
@@ -611,10 +611,11 @@
 		E00000000000000000000032 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				APP_ID_BASE = com.kris.worktime;
 				CODE_SIGN_ENTITLEMENTS = WorkTimeWatchWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 5DPVF3DTU8;
+				DEVELOPMENT_TEAM = B22W87PX49;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WorkTimeWatchWidget/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = WorkTime;
@@ -624,7 +625,6 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				APP_ID_BASE = com.ray.worktime;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_ID_BASE).watchkitapp.widget";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
@@ -638,10 +638,11 @@
 		E00000000000000000000033 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				APP_ID_BASE = com.kris.worktime;
 				CODE_SIGN_ENTITLEMENTS = WorkTimeWatchWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 5DPVF3DTU8;
+				DEVELOPMENT_TEAM = B22W87PX49;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WorkTimeWatchWidget/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = WorkTime;
@@ -651,7 +652,6 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				APP_ID_BASE = com.ray.worktime;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_ID_BASE).watchkitapp.widget";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;

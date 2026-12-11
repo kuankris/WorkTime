@@ -102,13 +102,6 @@ private struct ClockButton: View {
             .tint(state.isWorking ? amber : accent)
             .disabled(model.pending)
 
-            if state.isWorking {
-                Button(state.isOnBreak ? "結束休息" : "開始休息",
-                       systemImage: state.isOnBreak ? "play.fill" : "cup.and.saucer.fill") {
-                    model.toggleBreak()
-                }
-                .disabled(model.pending)
-            }
             if !model.reachable {
                 Text("iPhone 未連線，會在連上後打卡").font(.footnote).foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
