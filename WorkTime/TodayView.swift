@@ -136,8 +136,6 @@ private struct TodayContent: View {
             HStack(spacing: 0) {
                 trioItem("上班", today?.firstIn.map(Fmt.hm) ?? "—")
                 Divider().frame(height: 36)
-                trioItem("休息", "\(Int(((today?.breakSeconds ?? 0) / 60).rounded())) 分")
-                Divider().frame(height: 36)
                 trioItem(outLabel, outValue)
             }
         }
