@@ -76,8 +76,7 @@ struct SettingsView: View {
             LabeledContent("每日標準工時", value: "\(store.settings.targetHours.formatted()) 小時（固定）")
             Toggle("自動扣除午休", isOn: $store.settings.lunchEnabled)
             if store.settings.lunchEnabled {
-                DatePicker("午休開始", selection: minutesBinding(\.lunchStartMinutes), displayedComponents: .hourAndMinute)
-                DatePicker("午休結束", selection: minutesBinding(\.lunchEndMinutes), displayedComponents: .hourAndMinute)
+                LabeledContent("午休", value: "上班滿 4 小時後扣 1 小時")
             }
             Picker("加班前休息", selection: $store.settings.overtimeBreakMinutes) {
                 Text("不休息").tag(0)
@@ -104,7 +103,7 @@ struct SettingsView: View {
         } header: {
             Text("工作規則")
         } footer: {
-            Text("工時不含午休。標準工時做滿後，先休息再開始算加班；第一段要滿最低加班時數才算，之後未滿一個計算單位不計。休息日出勤整天都算加班。")
+            Text("不管幾點上班，在公司待滿 9 小時（含午休 1 小時）就是 8 小時工時。標準工時做滿後，先休息再開始算加班；第一段要滿最低加班時數才算，之後未滿一個計算單位不計。休息日出勤整天都算加班。")
         }
     }
 

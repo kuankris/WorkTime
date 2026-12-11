@@ -178,20 +178,23 @@ struct DaySummary: Identifiable {
 // MARK: - 計算
 
 enum WorkCalc {
-    /// 時段 a~b 與每日午休時段重疊的秒數
+    /// 午休規則：不管幾點上班，上班滿 4 小時後的那 1 小時算午休（不計工時）。
+    /// 例：09:00 上班 → 13:00–14:00 午休；07:00 上班 → 11:00–12:00 午休。
+    /// 所以待滿 9 小時 = 工作 8 小時。
+    static let lunchAfter: TimeInterval = 4 * 3600
+    static let lunchLength: TimeInterval = 3600
+
+    /// 這段上班（shiftStart 開始）裡，a~b 之間落在午休的秒數
+    static func lunchOverlap(shiftStart: Date, from a: Date, to b: Date, settings s: WorkSettings) -> TimeInterval {
+        guard s.lunchEnabled, b > a else { return 0 }
+        let ls = shiftStart.addingTimeInterval(lunchAfter)
+        let le = ls.addingTimeInterval(lunchLength)
+        return max(0, min(b, le).timeIntervalSince(max(a, ls)))
+    }
+
+    /// 一整段上班 a~b 要扣的午休秒數
     static func lunchOverlap(from a: Date, to b: Date, settings s: WorkSettings) -> TimeInterval {
-        guard s.lunchEnabled, b > a, s.lunchEndMinutes > s.lunchStartMinutes else { return 0 }
-        let cal = Calendar.current
-        let day0 = cal.startOfDay(for: a)
-        var total: TimeInterval = 0
-        for i in 0..<3 {
-            guard let day = cal.date(byAdding: .day, value: i, to: day0) else { continue }
-            let ls = day.addingTimeInterval(Double(s.lunchStartMinutes) * 60)
-            let le = day.addingTimeInterval(Double(s.lunchEndMinutes) * 60)
-            let overlap = min(b, le).timeIntervalSince(max(a, ls))
-            if overlap > 0 { total += overlap }
-        }
-        return total
+        lunchOverlap(shiftStart: a, from: a, to: b, settings: s)
     }
 
     /// 回傳可計的加班秒數：

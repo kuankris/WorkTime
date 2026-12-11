@@ -45,7 +45,7 @@ extension WidgetSnapshot {
         return WidgetSnapshot(updated: now, isWorking: true, isOnBreak: false,
                               start: now.addingTimeInterval(-3 * 3600), targetEnd: now.addingTimeInterval(6 * 3600),
                               todayWorked: 3 * 3600, targetSeconds: 8 * 3600,
-                              lunchStartMinutes: nil, lunchEndMinutes: nil,
+                              lunchFrom: nil, lunchTo: nil,
                               monthOvertimeHours: 12.5, monthPay: 2800, lastOut: nil)
     }
 }

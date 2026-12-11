@@ -422,7 +422,7 @@ final class Store: ObservableObject {
         guard remain > 0 else { return nil }
         var t = now.addingTimeInterval(remain)
         for _ in 0..<4 {
-            t = now.addingTimeInterval(remain + WorkCalc.lunchOverlap(from: now, to: t, settings: settings))
+            t = now.addingTimeInterval(remain + WorkCalc.lunchOverlap(shiftStart: a.start, from: now, to: t, settings: settings))
         }
         return t
     }
@@ -447,8 +447,8 @@ final class Store: ObservableObject {
                        targetEnd: active == nil ? nil : (estimatedEnd(now: now) ?? now),
                        todayWorked: (activeDay ?? today)?.worked ?? 0,
                        targetSeconds: s.targetSeconds,
-                       lunchStartMinutes: s.lunchEnabled ? s.lunchStartMinutes : nil,
-                       lunchEndMinutes: s.lunchEnabled ? s.lunchEndMinutes : nil,
+                       lunchFrom: s.lunchEnabled ? active.map { $0.start.addingTimeInterval(WorkCalc.lunchAfter) } : nil,
+                       lunchTo: s.lunchEnabled ? active.map { $0.start.addingTimeInterval(WorkCalc.lunchAfter + WorkCalc.lunchLength) } : nil,
                        monthOvertimeHours: monthOvertime(containing: now, now: now) / 3600,
                        monthPay: s.monthlySalary > 0 ? monthOvertimePay(containing: now, now: now) : nil,
                        lastOut: today?.hasLive == false ? today?.lastOut : nil)
